@@ -1,0 +1,18 @@
+Section 9: rank-based selection in finite populations (Figure 5)
+  N = 40000, D = 0.25, sampling resolution N^(-1/2) = 0.005
+
+  quantity                                            simulated  predicted   manuscript
+  -------------------------------------------------- ---------- ----------   -------------
+  (a) canonical, distance to the secant law              0.0035   < 0.0050   0.004
+  (a) canonical, variance                                0.6101     0.6169   0.610 / 0.617
+  (b) median of three, distance to the logistic law      0.0033   < 0.0050   0.003
+  (b) median of three, variance                          0.8168     0.8225   0.817 / 0.822
+  (c) three-way tournament, speed of the median          0.2348     0.2372   0.235 / 0.237
+  (d) remedian, variance                                 0.1612     0.1620   0.161 / 0.162
+  (d) remedian, excess kurtosis                          0.0689     0.0686   0.069 / 0.069
+
+  The last column gives the values printed in the manuscript (simulated / predicted).
+  Distances are Kolmogorov distances between the empirical law, centered at its median,
+  and the predicted law.  They are compared with the sampling resolution N^(-1/2).
+  The speed in (c) is the least-squares slope of the population median over 20 <= t <= 60.
+  The predicted values for (d) are computed in constants.py.

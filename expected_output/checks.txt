@@ -1,0 +1,164 @@
+
+1. One-step identities of the canonical operator (eq. (18), Remark 2)
+---------------------------------------------------------------------
+                                                                               computed     closed form
+  ok   D(f || rho[f]) = log 2, normal(0,1)                                 0.6931471806    0.6931471806
+  ok   D(rho[f] || f) = 1 - log 2, normal(0,1)                             0.3068528194    0.3068528194
+  ok   total variation = 1/pi, normal(0,1)                                 0.3183098862    0.3183098862
+  ok   Hellinger affinity = 2 sqrt(2)/pi, normal(0,1)                      0.9003163162    0.9003163162
+  ok   chi-square divergence = 1/2, normal(0,1)                            0.5000000000    0.5000000000
+  ok   D(f || rho[f]) = log 2, exponential(1)                              0.6931471806    0.6931471806
+  ok   D(rho[f] || f) = 1 - log 2, exponential(1)                          0.3068528194    0.3068528194
+  ok   total variation = 1/pi, exponential(1)                              0.3183098862    0.3183098862
+  ok   Hellinger affinity = 2 sqrt(2)/pi, exponential(1)                   0.9003163162    0.9003163162
+  ok   chi-square divergence = 1/2, exponential(1)                         0.5000000000    0.5000000000
+  ok   D(f || rho[f]) = log 2, semicircle(-1,1)                            0.6931471806    0.6931471806
+  ok   D(rho[f] || f) = 1 - log 2, semicircle(-1,1)                        0.3068528194    0.3068528194
+  ok   total variation = 1/pi, semicircle(-1,1)                            0.3183098862    0.3183098862
+  ok   Hellinger affinity = 2 sqrt(2)/pi, semicircle(-1,1)                 0.9003163162    0.9003163162
+  ok   chi-square divergence = 1/2, semicircle(-1,1)                       0.5000000000    0.5000000000
+
+2. Bernoulli experiment (Proposition 2)
+---------------------------------------
+                                                                               computed     closed form
+  ok   eq. (17) integrates to one, (a, b) = (1, 0)                         1.0000000000    1.0000000000
+  ok   eq. (17) integrates to one, (a, b) = (2, 1)                         1.0000000000    1.0000000000
+  ok   eq. (17) integrates to one, (a, b) = (3, 5)                         1.0000000000    1.0000000000
+  ok   P(theta <= 0.1) under the arcsine law                               0.2048330000    0.2048327647
+  ok   P(theta <= 0.5) under the arcsine law                               0.5000000000    0.5000000000
+  ok   P(theta <= 0.8) under the arcsine law                               0.7048330000    0.7048327647
+  ok   Fisher information about the rank = 4 pi^2, z = 0.13               39.4784176044   39.4784176044
+  ok   Fisher information about the rank = 4 pi^2, z = 0.37               39.4784176044   39.4784176044
+  ok   Fisher information about the rank = 4 pi^2, z = 0.90               39.4784176044   39.4784176044
+
+3. Rank-based selection schemes (Table 1, eqs. (68) and (69))
+-------------------------------------------------------------
+                                                                               computed     closed form
+  ok   tournament, best of 2: log s - 1 + 1/s                              0.1931471806    0.1931471806
+  ok   tournament, best of 3: log s - 1 + 1/s                              0.4319456220    0.4319456220
+  ok   tournament, best of 7: log s - 1 + 1/s                              1.0887672919    1.0887672919
+  ok   linear ranking, eta = 0.0: eq. (68)                                 0.1931471806    0.1931471806
+  ok   linear ranking, eta = 0.3: eq. (68)                                 0.0863832850    0.0863832850
+  ok   linear ranking, eta = 0.8: eq. (68)                                 0.0066936433    0.0066936433
+  ok   truncation, top fraction 0.2: log(1/T)                              1.6094379124    1.6094379124
+  ok   median of three: log 6 - 5/3                                        0.1250928026    0.1250928026
+  ok   canonical: 1 - log 2                                                0.3068528194    0.3068528194
+  ok   three-way tournament: A_w(0.25) of eq. (69)                         0.1562500000    0.1562500000
+  ok   three-way tournament: A_w(0.60) of eq. (69)                         0.5472000000    0.5472000000
+  ok   three-way tournament: mean rank - 1/2 = (p3 - p1)/4                 0.0500000000    0.0500000000
+
+4. Types I and II (Lemma 1, Proposition 7)
+------------------------------------------
+                                                                               computed     closed form
+  ok   Type I kernel integrates to one                                     1.0000000000    1.0000000000
+  ok   Type II kernel integrates to one                                    1.0000000000    1.0000000000
+  ok   multiplier of Type I = 12/(pi e)                                    1.4051959566    1.4051959566
+  ok   multiplier of Type II = 2e/pi                                       1.7305119589    1.7305119589
+  ok   w_I(z)/z -> 24/e as z -> 0   (z = 1e-9)                             8.8291063963    8.8291065881
+  ok   w_II(z)/z -> e as z -> 0     (z = 1e-9)                             2.7182818875    2.7182818285
+  ok   D(f || rho_I[f]) = 3/2 - log(12/pi)                                 0.1598232361    0.1598232361
+  ok   D(f || rho_II[f]) = log(2 pi) - 3/2                                 0.3378770664    0.3378770664
+  ok   their sum = log zeta(2), eq. (66)                                   0.4977003025    0.4977003025
+
+5. Koenigs law of the canonical kernel (Theorem 5, Proposition 3)
+-----------------------------------------------------------------
+                                                                               computed     closed form
+  ok   Schroeder equation K(2u) = A(K(u)), largest error                   0.0000000000    0.0000000000
+  ok   the density K' integrates to one                                    1.0000000000    1.0000000000
+  ok   variance of the Koenigs law, eq. (22)                               0.1661868821    0.1661868821
+  ok   P(X_2 <= 0.4), exponential datum, Monte Carlo                       0.0421813957    0.0420578270
+  ok   P(X_2 <= 0.7), exponential datum, Monte Carlo                       0.5123921406    0.5136561655
+  ok   P(X_2 <= 1.1), exponential datum, Monte Carlo                       0.9549589754    0.9548724696
+  ok   -log(1 - K(u)) / u^(log2 3) at u = 64, against Theta(0)             3.8828452560    3.8815530786
+       Theta is positive, with mean 3.881579312 and relative oscillation 1.47e-5 over a period.
+
+6. Derangetropy flow (Theorem 7)
+--------------------------------
+                                                                               computed     closed form
+  ok   kernel of eq. (30) = Poisson kernel (31), t = 0.3                   0.0000000000    0.0000000000
+  ok   D(f_t || f_0) = 2 log cosh(t/2), t = 0.3                            0.0224161278    0.0224161278
+  ok   D(f_0 || f_t) = 2 log cosh(t/2), t = 0.3                            0.0224161278    0.0224161278
+  ok   kernel of eq. (30) = Poisson kernel (31), t = 1.0                   0.0000000000    0.0000000000
+  ok   D(f_t || f_0) = 2 log cosh(t/2), t = 1.0                            0.2402290139    0.2402290139
+  ok   D(f_0 || f_t) = 2 log cosh(t/2), t = 1.0                            0.2402290139    0.2402290139
+  ok   kernel of eq. (30) = Poisson kernel (31), t = 2.5                   0.0000000000    0.0000000000
+  ok   D(f_t || f_0) = 2 log cosh(t/2), t = 2.5                            1.2714851075    1.2714851075
+  ok   D(f_0 || f_t) = 2 log cosh(t/2), t = 2.5                            1.2714851075    1.2714851075
+  ok   kernel of eq. (30) = Poisson kernel (31), t = 6.0                   0.0000000000    0.0000000000
+  ok   D(f_t || f_0) = 2 log cosh(t/2), t = 6.0                            4.6186570092    4.6186570092
+  ok   D(f_0 || f_t) = 2 log cosh(t/2), t = 6.0                            4.6186570092    4.6186570092
+  ok   P(X_t <= 0.3), t = 1.3, exponential datum, Monte Carlo              0.0895215000    0.0894711317
+  ok   P(X_t <= 0.7), t = 1.3, exponential datum, Monte Carlo              0.5129395000    0.5125235482
+  ok   P(X_t <= 1.2), t = 1.3, exponential datum, Monte Carlo              0.8848690000    0.8849403560
+  ok   entropy H(f_t), eq. (35), normal datum, t = 0.5                     1.1959057791    1.1959057791
+  ok   entropy H(f_t), eq. (35), normal datum, t = 2.0                     0.1407272475    0.1407272475
+  ok   entropy H(f_t), eq. (35), normal datum, t = 5.0                    -2.7034960138   -2.7034960138
+  ok   entropy H(f_t), eq. (35), normal datum, t = 9.0                    -6.6949275351   -6.6949275356
+  ok   entropy law (36): H(f_t) + t -> log(4 / f_0(m)), t = 9              2.3050724649    2.3052328943
+
+7. Flows of single-well kernels (Theorem 9)
+-------------------------------------------
+                                                                               computed     closed form
+  ok   median of three: h_v / closed form - 1, largest value               0.0000333982    0.0000000000
+  ok   canonical kernel: h_v / closed form - 1, largest value              0.0000629420    0.0000000000
+  ok   tail index of the limit law = 1/(lambda - 1), Type I                2.4679179271    2.4679417051
+  ok   tail index of the limit law = 1/(lambda - 1), Type II               1.3688959695    1.3689029835
+  ok   tail index of the limit law = 1/(lambda - 1), Type III              0.9999964535    1.0000000000
+  ok   tail index of the limit law = 1/(lambda - 1), median of three       1.9999879700    2.0000000000
+
+8. Steady laws of the rank reaction-diffusion equation (Propositions 4 and 5)
+-----------------------------------------------------------------------------
+                                                                               computed     closed form
+  ok   canonical kernel: energy = 2/pi^2                                   0.2026423673    0.2026423673
+  ok   median of three: energy = 1/6                                       0.1666666667    0.1666666667
+  ok   secant law solves F' = sqrt(2 Phi(F)), largest error                0.0000000000    0.0000000000
+  ok   logistic law solves F' = sqrt(2 Phi(F)), largest error              0.0000000000    0.0000000000
+  ok   median of three: second eigenvalue = -3/4                          -0.7499998558   -0.7500000000
+  ok   canonical kernel: no eigenvalue in (-1, 0), spectral gap 1          1.0000000000    1.0000000000
+
+9. Traveling law of the three-way tournament (Theorem 12, Proposition 10)
+-------------------------------------------------------------------------
+                                                                               computed     closed form
+  ok   speed c of eq. (70), p = (0.1, 0.6, 0.3), PDE solution              0.2376587959    0.2371708245
+  ok     int (F')^2 dx = 1/(6 delta)                                       0.2108185107    0.2108185107
+  ok     mean-rank rule (49) returns the same speed                        0.2371708245    0.2371708245
+  ok   speed c of eq. (70), p = (0.0, 0.7, 0.3), PDE solution              0.3038269162    0.3033899381
+  ok     int (F')^2 dx = 1/(6 delta)                                       0.2472066162    0.2472066162
+  ok     mean-rank rule (49) returns the same speed                        0.3033899381    0.3033899381
+  ok   speed c of eq. (70), p = (0.2, 0.6, 0.2), PDE solution              0.0000000000    0.0000000000
+  ok     int (F')^2 dx = 1/(6 delta)                                       0.2108185107    0.2108185107
+
+10. Randomized cascade (Theorems 14 and 16)
+-------------------------------------------
+                                                                               computed     closed form
+  ok   moment function m(q) of eq. (56), q = -0.25                         1.4036694372    1.4036694385
+  ok   moment function m(q) of eq. (56), q = 0.5                           0.9003163162    0.9003163162
+  ok   moment function m(q) of eq. (56), q = 2                             1.5000000000    1.5000000000
+  ok   moment function m(q) of eq. (56), q = 3.5                           3.2925853848    3.2925853848
+  ok   kappa'(0) = -log 2                                                 -0.6931471806   -0.6931471806
+  ok   kappa'(1) = 1 - log 2                                               0.3068528194    0.3068528194
+  ok   kappa''(0) = pi^2/3                                                 3.2898681337    3.2898681337
+  ok   E[S_3'(z)^2] = m(2)^3 = (3/2)^3, Monte Carlo                        3.3823253160    3.3750000000
+  ok   E[S_3'(z)] = 1, Monte Carlo                                         1.0022375414    1.0000000000
+  ok   sum_n E[sin^2(pi z_n)] = 2 pi^2 z(1 - z), z = 0.3, Monte Carlo      4.1414400952    4.1452338485
+  ok   tempered kernel, lambda = 0.3: Lyapunov exponent                   -0.0232997424   -0.0232997424
+  ok   tempered kernel, lambda = 0.7: Lyapunov exponent                   -0.1542340250   -0.1542340250
+  ok   tempered kernel, lambda = 1.0: Lyapunov exponent                   -0.6931471806   -0.6931471806
+  ok   Lyapunov exponent = -D(f || rho_w[f]), Type I                      -0.1594531445   -0.1598232361
+  ok     P(z_n -> 1) = z for z = 0.3                                       0.2895000000    0.3000000000
+  ok   Lyapunov exponent = -D(f || rho_w[f]), Type II                     -0.3386406315   -0.3378770664
+  ok     P(z_n -> 1) = z for z = 0.3                                       0.3035000000    0.3000000000
+  ok   Lyapunov exponent = -D(f || rho_w[f]), Type III                    -0.6920082658   -0.6931471806
+  ok     P(z_n -> 1) = z for z = 0.3                                       0.3035000000    0.3000000000
+  ok   Lyapunov exponent = -D(f || rho_w[f]), median of three             -0.2091624116   -0.2082405308
+  ok     P(z_n -> 1) = z for z = 0.3                                       0.2980000000    0.3000000000
+
+11. Amari-Chentsov tensor of the Cauchy family (Section 5)
+----------------------------------------------------------
+                                                                               computed     closed form
+  ok   T_mmm = 0                                                           0.0000000000    0.0000000000
+  ok   T_mmg = 0                                                           0.0000000000    0.0000000000
+  ok   T_mgg = 0                                                           0.0000000000    0.0000000000
+  ok   T_ggg = 0                                                           0.0000000000    0.0000000000
+
+All 117 checks passed.

@@ -1,0 +1,27 @@
+Numerical constants of the manuscript
+
+  quantity                                             definition           place                printed  computed
+  --------------------------------------------------------------------------------------------------------------------
+  Chernoff information of the canonical update (nats)  -min kappa(q)        Remark 2             0.109    0.1091170039
+  Koenigs law, canonical kernel: variance              moments of K         Theorem 5, eq. (22)  0.166    0.1661868821
+  Koenigs law, canonical kernel: excess kurtosis       moments of K         Section 4            0.164    0.1644211865
+  Koenigs law, canonical kernel: entropy (nats)        -int K' log K'       eq. (26)             0.521    0.5211203863
+  Koenigs law, canonical kernel: tail exponent         log 3 / log 2        Section 8            1.585    1.584962501
+  Remedian, base 3: rate exponent                      log(3/2) / log 3     Example 4            0.369    0.3690702464
+  Remedian, base 3: tail exponent                      log 2 / log(3/2)     Example 4            1.710    1.709511291
+  Remedian, base 3: variance of the Koenigs law        moments of K         Example 4            0.162    0.1620020137
+  Remedian, base 3: excess kurtosis                    moments of K         Example 4            0.069    0.0685890497
+  Type I: tail exponent of the Koenigs law             log 2 / log lam_I    Section 8            2.038    2.037608838
+  Type II: tail exponent of the Koenigs law            log 2 / log lam_II   Section 8            1.264    1.263904671
+  Type I: tail index of the limit law of the flow      1 / (lam_I - 1)      Sections 5 and 8     2.468    2.467941705
+  Type II: tail index of the limit law of the flow     1 / (lam_II - 1)     Sections 5 and 8     1.369    1.368902984
+  Secant law of width sqrt(D), D = 1/4: variance       pi^2 D / 4           Section 9            0.617    0.6168502751
+  Logistic law of scale sqrt(D), D = 1/4: variance     pi^2 D / 3           Section 9            0.822    0.8224670334
+  Three-way tournament (0.1, 0.6, 0.3): speed          eq. (70)             Section 9            0.237    0.2371708245
+  Sampling resolution for N = 40000                    N^(-1/2)             Section 9            0.005    0.005
+
+  Multipliers of the kernels (Lemma 1): lam_I = 12/(pi e) = 1.405195957,  lam_II = 2e/pi = 1.730511959
+  The Chernoff information is attained at q = 0.400441.
+  Entropy of the Koenigs law of the median-of-three kernel (not quoted): 0.5087727701
+
+  All 17 computed values round to the values printed in the manuscript.

@@ -1,0 +1,5 @@
+# Tested with Python 3.13.18 and the versions given in the comments.
+numpy        # 2.5.3
+scipy        # 1.18.1
+mpmath       # 1.3.0
+matplotlib   # 3.11.2
